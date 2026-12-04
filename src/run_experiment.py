@@ -27,6 +27,9 @@ EXPERIMENTS = [
 
     {"EXPERIMENT_NAME": "time_features",
      "FEATURE_SET": "time"},
+
+    {"EXPERIMENT_NAME": "all_features",
+     "FEATURE_SET": "all"},
 ]
 
 
